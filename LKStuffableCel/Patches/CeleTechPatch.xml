@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+<!--Category of material-->
+<Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="CMC_HPA_Base"]</xpath>
+		<value>
+		<stuffCategories>
+				<li>Metallic</li>
+			</stuffCategories>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="CMC_HPA_Heavy"]</xpath>
+		<value>
+		<stuffCategories>
+				<li>Metallic</li>
+			</stuffCategories>
+		</value>
+	</Operation>
+	<!--Amount of material it costs-->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="CMC_HPA_Base"]</xpath>
+		<value>
+		<costStuffCount>100</costStuffCount>
+		</value>
+	</Operation>
+  <Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="CMC_HPA_Heavy"]</xpath>
+		<value>
+		<costStuffCount>100</costStuffCount>
+		</value>
+	</Operation>
+  <!--Category of material-->
+<Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="CMChelmet"]</xpath>
+		<value>
+		<stuffCategories>
+				<li>Metallic</li>
+			</stuffCategories>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="CMChelmetM"]</xpath>
+		<value>
+		<stuffCategories>
+				<li>Metallic</li>
+			</stuffCategories>
+		</value>
+	</Operation>
+	<!--Amount of material it costs-->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="CMChelmet"]</xpath>
+		<value>
+		<costStuffCount>100</costStuffCount>
+		</value>
+	</Operation>
+  <Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="CMChelmetM"]</xpath>
+		<value>
+		<costStuffCount>100</costStuffCount>
+		</value>
+	</Operation>
+	  <!--Category of material-->
+<Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="CMC_ARGoggles"]</xpath>
+		<value>
+		<stuffCategories>
+				<li>Metallic</li>
+			</stuffCategories>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="CMC_ARGoggles_Cat"]</xpath>
+		<value>
+		<stuffCategories>
+				<li>Metallic</li>
+			</stuffCategories>
+		</value>
+	</Operation>
+	<!--Amount of material it costs-->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="CMC_ARGoggles"]</xpath>
+		<value>
+		<costStuffCount>100</costStuffCount>
+		</value>
+	</Operation>
+  <Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="CMC_ARGoggles_Cat"]</xpath>
+		<value>
+		<costStuffCount>100</costStuffCount>
+		</value>
+	</Operation>
+	
+  
+</Patch>
